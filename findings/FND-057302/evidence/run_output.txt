@@ -1,0 +1,12 @@
+pi_2^-45
+  gap_over_am: 0.00024695031894
+  bound_over_am: 0.000247016821793
+  bound_over_gap: 1.00026929649
+  overstatement_fraction: 0.000269296487505
+
+pi_2^-36
+  gap_over_am: 0.0121157825347
+  bound_over_am: 0.0121940538356
+  bound_over_gap: 1.00646027614
+  overstatement_fraction: 0.00646027614272
+
